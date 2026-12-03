@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "entsoe-snapshots"
+version = "0.1.0"
+description = "Record ENTSO-E Transparency Platform API responses as dated snapshots, so you can see what a series showed when you read it and what changed later."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Voltstack" }]
+keywords = ["entso-e", "transparency platform", "electricity", "energy data", "archive", "snapshots", "point-in-time"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
+    "Topic :: System :: Archiving",
+]
+dependencies = []
+
+[project.optional-dependencies]
+tz = ["tzdata"]
+test = ["pytest>=7"]
+
+[project.scripts]
+entsoe-snapshots = "entsoe_snapshots.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/achristopoulos-cmyk/entsoe-snapshots"
+Source = "https://github.com/achristopoulos-cmyk/entsoe-snapshots"
+Issues = "https://github.com/achristopoulos-cmyk/entsoe-snapshots/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["live: calls the real ENTSO-E API; runs only when ENTSOE_API_TOKEN is set"]

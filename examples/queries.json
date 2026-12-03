@@ -1,0 +1,37 @@
+{
+  "store": "entsoe-archive",
+  "min_interval_seconds": 2,
+  "queries": [
+    {
+      "name": "de-lu-day-ahead",
+      "timezone": "Europe/Brussels",
+      "days": [-1, 0, 1],
+      "params": {
+        "documentType": "A44",
+        "in_Domain": "10Y1001A1001A82H",
+        "out_Domain": "10Y1001A1001A82H",
+        "contract_MarketAgreement.type": "A01"
+      }
+    },
+    {
+      "name": "de-lu-actual-load",
+      "timezone": "Europe/Brussels",
+      "days": [-2, -1, 0],
+      "params": {
+        "documentType": "A65",
+        "processType": "A16",
+        "outBiddingZone_Domain": "10Y1001A1001A82H"
+      }
+    },
+    {
+      "name": "de-lu-generation-per-type",
+      "timezone": "Europe/Brussels",
+      "days": [-2, -1, 0],
+      "params": {
+        "documentType": "A75",
+        "processType": "A16",
+        "in_Domain": "10Y1001A1001A82H"
+      }
+    }
+  ]
+}

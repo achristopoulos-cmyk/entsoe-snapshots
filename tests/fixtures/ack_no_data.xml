@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Acknowledgement_MarketDocument xmlns="urn:iec62325.351:tc57wg16:451-1:acknowledgementdocument:7:0">
+  <mRID>4b4b4b4b-4b4b-4b4b-4b4b-4b4b4b4b4b05</mRID>
+  <createdDateTime>2026-11-29T06:00:01Z</createdDateTime>
+  <sender_MarketParticipant.mRID codingScheme="A01">10XTEST-SENDER-X</sender_MarketParticipant.mRID>
+  <sender_MarketParticipant.marketRole.type>A32</sender_MarketParticipant.marketRole.type>
+  <receiver_MarketParticipant.mRID codingScheme="A01">10XTEST-SENDER-X</receiver_MarketParticipant.mRID>
+  <receiver_MarketParticipant.marketRole.type>A39</receiver_MarketParticipant.marketRole.type>
+  <received_MarketDocument.createdDateTime>2026-11-29T06:00:01Z</received_MarketDocument.createdDateTime>
+  <Reason>
+    <code>999</code>
+    <text>No matching data found for the requested interval (made-up fixture text)</text>
+  </Reason>
+</Acknowledgement_MarketDocument>
